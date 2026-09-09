@@ -1,0 +1,27 @@
+
+   5 -- Crear la base de datos
+   6 CREATE DATABASE IF NOT EXISTS eclipse;
+   5 -- Crear la base de datos
+   6 CREATE DATABASE IF NOT EXISTS eclipse;
+   7
+   8 -- Seleccionar la base de datos
+   9 USE eclipse;
+  10
+  11 -- Crear la tabla de partidas
+  12 CREATE TABLE IF NOT EXISTS partida (
+  13     nombreJugador VARCHAR(50) NOT NULL,
+  14     puntuacion DOUBLE NOT NULL,
+  15     numero INT NOT NULL
+  16 );
+  17
+  18 -- Crear el usuario de la base de datos (opcional, para mayor seguridad)
+  19 -- Descomenta las siguientes líneas si necesitas crear el usuario
+  20 -- CREATE USER IF NOT EXISTS 'Eclipse'@'localhost' IDENTIFIED BY '123';
+  21 -- GRANT ALL PRIVILEGES ON eclipse.* TO 'Eclipse'@'localhost';
+  22 -- FLUSH PRIVILEGES;
+  23
+  24 -- Verificar que la tabla se creó correctamente
+  25 DESCRIBE partida;
+  26
+  27 -- Mostrar la estructura de la tabla
+  28 SELECT 'Base de datos eclipse creada exitosamente' AS Mensaje;
